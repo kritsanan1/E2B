@@ -3,10 +3,10 @@
   "version": "0.1.6",
   "private": true,
   "scripts": {
-    "dev": "node prebuild.js && next dev",
+    "dev": "node prebuild.js && next dev -p 5000 -H 0.0.0.0",
     "prebuild": "node prebuild.js",
     "build": "node prebuild.js && next build",
-    "start": "next start",
+    "start": "next start -p 5000 -H 0.0.0.0",
     "lint": "next lint",
     "format": "prettier --write .",
     "rm-next-cache": "rm -rf .next/cache",
